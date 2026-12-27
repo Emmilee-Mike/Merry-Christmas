@@ -1,0 +1,26 @@
+body {
+        background-color: #f2f2f2;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+.container {
+        text-align: center;
+        align-items: start;
+        padding: 30px;
+        border: 2px solid #f80505;
+        margin: 50px;
+        background-color: #f80505;
+        color:aliceblue;
+        
+
+    }
+    img {
+    height: 350px;
+    flex-direction: column;
+    margin: 10px;
+    }
+
+    span{
+        color: #04f14b;
+    }
+    
